@@ -4,8 +4,8 @@ from . import views
 
 urlpatterns = [
     path('', views.user_signup, name="signup"),
-    path('admins/home/', views.admin_home, name="ahome"),
-    path('users/home/', views.user_home, name="home"),
+    path('admins/home/', views.admin_home, name="admin_home"),
+    path('users/home/', views.user_home, name="user_home"),
     path('signup/user/', views.user_signup, name='user_signup'),
     path('signup/admin/', views.admin_signup, name='admin_signup'),
     path('signin/user/', views.user_signin, name='user_signin'),
@@ -18,8 +18,8 @@ urlpatterns = [
     path('users/password-reset/<uidb64>/<token>/', views.user_password_recovery, name='password_recovery'),
     path('users/password-recovery/<str:uidb64>/<str:token>/', views.user_password_recovery, name='password_reset'),
     path('users/save_profile/', views.user_save_profile, name='user_save_profile'),
-    path('admins/password-reset/', views.admin_password_reset, name='password_reset'),
-    path('admins/password-reset/<uidb64>/<token>/', views.admin_password_recovery, name='password_recovery'),
-    path('admins/password-recovery/<str:uidb64>/<str:token>/', views.admin_password_recovery, name='password_reset'),
+    path('admins/password-reset/', views.admin_password_reset, name='admin_password_reset'),
+    path('admins/password-reset/<uidb64>/<token>/', views.admin_password_recovery, name='admin_password_recovery'),
+    path('admins/password-recovery/<str:uidb64>/<str:token>/', views.admin_password_recovery, name='admin_password_reset_link'),
     path('admins/save_profile/', views.admin_save_profile, name='admin_save_profile'),
 ]
